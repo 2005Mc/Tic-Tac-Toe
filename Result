@@ -1,0 +1,79 @@
+0 | 1 | 2
+--+---+--
+3 | 4 | 5
+--+---+--
+6 | 7 | 8
+
+Player X, Enter position (0-8): 1
+
+0 | X | 2
+--+---+--
+3 | 4 | 5
+--+---+--
+6 | 7 | 8
+
+Player O, Enter position (0-8): 3
+
+0 | X | 2
+--+---+--
+O | 4 | 5
+--+---+--
+6 | 7 | 8
+
+Player X, Enter position (0-8): 6
+
+0 | X | 2
+--+---+--
+O | 4 | 5
+--+---+--
+X | 7 | 8
+
+Player O, Enter position (0-8): 4
+
+0 | X | 2
+--+---+--
+O | O | 5
+--+---+--
+X | 7 | 8
+
+Player X, Enter position (0-8): 5
+
+0 | X | 2
+--+---+--
+O | O | X
+--+---+--
+X | 7 | 8
+
+Player O, Enter position (0-8): 8
+
+0 | X | 2
+--+---+--
+O | O | X
+--+---+--
+X | 7 | O
+
+Player X, Enter position (0-8): 0
+
+X | X | 2
+--+---+--
+O | O | X
+--+---+--
+X | 7 | O
+
+Player O, Enter position (0-8): 7
+
+X | X | 2
+--+---+--
+O | O | X
+--+---+--
+X | O | O
+
+Player X, Enter position (0-8): 2
+
+X | X | X
+--+---+--
+O | O | X
+--+---+--
+X | O | O
+
+Player X Wins!
